@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <!-- React.render -->
+  </head>
+
+  <body>
+    <!-- xml  -->
+    <header>
+      <nav>asd</nav>
+    </header>
+
+    <div id="root"></div>
+
+    <script>
+      // dùng js để tạo jsx => html ảo
+
+      //   const h1 = document.createElement('h1')
+      //   h1.classList = 'h1'
+      //   h1.title = 'the h1'
+      //   h1.innerHTML = 'the h1'
+      //   const body = document.body.append(h1)
+
+      // React.createElement => tạo ra 1 cái thẻ vd: <h1/> <div/>
+
+      //   const postItem = React.createElement(
+      //     'div',
+      //     { className: 'post-item', id: 'post' },
+      //     React.createElement(
+      //       'h2',
+      //       { title: 'h2' },
+      //       React.createElement(
+      //         'span',
+      //         {
+      //           className: 'spam',
+      //         },
+      //         'children'
+      //       )
+      //     ),
+      //     React.createElement('h3', { title: 'h3' }, 'h3'),
+      //     React.createElement('h4', { title: 'h4' }, 'h4'),
+      //     React.createElement('h5', { title: 'h5' }, 'h5')
+      //   )
+
+      //   const container = document.getElementById('root')
+      //   const root = ReactDOM.createRoot(container)
+      //   root.render(postItem)
+
+      //   <div>
+      //       <h1>bán đồ công nghệ</h1>
+      //   </div>
+
+      // cách react render
+
+      const data = new Promise((resolve) => {
+        setTimeout(() => {
+          resolve([
+            {
+              label: '21321',
+            },
+            {
+              label: '21321',
+            },
+            {
+              label: '21321',
+            },
+          ])
+        }, 1000)
+      })
+      const container = document.getElementById('root')
+
+      const list = React.createElement(
+        'ul',
+        null,
+        [2, 3, 4].map((item) => React.createElement('li', { key: item }, item))
+      )
+
+      const root = ReactDOM.createRoot(container)
+      root.render(list)
+    </script>
+  </body>
+</html>

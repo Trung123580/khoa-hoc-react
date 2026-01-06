@@ -1,0 +1,20 @@
+SPA vs MPA (Single Page / Multi Page) 
+
+ES6 ( 
+    arrow func,
+    obj,
+    destructuring, 
+    rest,
+    spread operator,
+    import / export
+ ) 
+
+// hàm làm việc với mảng
+// ? : , ??, .?, ||
+
+ React.createElement
+
+
+ <h1>asdasd</h1>
+ id='root'
+ React.createElement("h1", {className: "center", style: "color: red"}, 'asdasd')
